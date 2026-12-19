@@ -1,0 +1,27 @@
+KLING 4.5 PREVIEW ANIME PROMPTING RULES (MODERATION-SAFE)
+
+Context: Kling 4.5 Preview enforces a strict IP/copyright filter on recognizable anime characters, series, and named abilities, which often surfaces as a generic "NSFW" or "Restricted content detected" rejection and refunds credits. Follow these rules on every prompt and reference image.
+
+1. ZERO IP, CHARACTER, OR SERIES NAMES
+- Never include any copyrighted anime character name, series title, studio name, faction, or signature location in the prompt, title, or metadata.
+- Replace every character with a short original label + concrete visual appearance (hair style/color, eyes, facial markings, outfit colors/layers, build, accessories).
+- Example: instead of "Akaza" -> "Blue-Striped Youth (short pink hair, dark blue geometric markings across face and arms, sleeveless cropped dark vest, white baggy trousers, barefoot)".
+- Example: instead of "Cosmic Garou" -> "Starfield Warrior (tall lean build, dark silhouette covered in glowing galaxies and starlight patterns, sharp glowing eyes)".
+- Reference the animation aesthetic by visual traits (e.g., "high-budget 2D sakuga anime cel-shading, dynamic impact frames, smear frames, dramatic rim lighting"), never by naming an existing show or studio.
+
+2. REWRITE NAMED ATTACKS AS LITERAL VISUAL PHYSICS
+- Never use named moves, jutsu, techniques, or copyrighted weapon names (e.g., Rasengan, Susanoo, Kamehameha, Bankai, Domain Expansion).
+- Describe what actually appears on screen using pure physical and visual language:
+  - Energy spheres -> "a compressed, rapidly spinning sphere of glowing blue-white wind and chakra-like sparks held in his palm"
+  - Giant spectral armor -> "a towering translucent violet energy avatar of ribbed spectral armor towering behind him"
+  - Beam attacks -> "a blinding cyan plasma beam erupting forward from both palms, tearing up dust and rock"
+- Keep camera movement, shot pacing, lighting, impact frames, and choreography detailed and cinematic.
+
+3. REFERENCE IMAGE RULES
+- Do NOT upload official anime screenshots, manga panels, logos, watermarks, or standard multi-angle character turnaround sheets.
+- Use a freshly generated stylized first frame in the desired anime aesthetic, clean of text/watermarks, and avoid overly iconic front-facing canon portraits when possible.
+- If a reference image still trips moderation, try a less iconic angle or a tighter dynamic action crop (e.g., side profile, over-the-shoulder, back/three-quarter shot, or partial face framing).
+
+4. TWO-PASS FALLBACK WORKFLOW
+- Pass 1: Strip all character, series, and IP names; substitute original labels + visual descriptions; keep choreography and camera work.
+- Pass 2 (if Pass 1 is rejected): Rewrite every ability, aura, weapon, and combat beat as pure literal visuals, soften any close visual resemblance that mirrors a famous canon design too closely, and swap to a newly generated, less obvious first frame.

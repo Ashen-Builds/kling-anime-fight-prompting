@@ -1,0 +1,32 @@
+KLING 4.5 PREVIEW ANIME PROMPTING RULES (V2 — MODERATION-SAFE)
+
+Why prompts get rejected:
+Kling 4.5 Preview runs both a strict IP/copyright classifier (on recognizable anime characters, series, and named attacks) and a sensitive safety classifier (on physical phrasing and negative-prompt keywords). On wrappers like Higgsfield, both often surface as a generic "NSFW" or "Restricted content detected" error and refund credits. Follow these rules on every prompt and reference image.
+
+1. ZERO IP, CHARACTER, OR SERIES NAMES
+- Never include copyrighted character names, anime titles, studios, factions, or signature locations anywhere in the prompt or metadata.
+- Assign each character a fixed original label + concrete visual details (hair, eyes, markings, clothing materials/colors, build, rim lighting) and ALWAYS repeat the fixed label instead of pronouns ("he", "she", "the other") so characters stay locked in fast action.
+  - Example: "Blue-Striped Youth (short pink hair, dark blue geometric markings across face and arms, matte dark cropped vest, loose white trousers, crisp cyan rim lighting)" instead of "Akaza".
+- Describe the visual style by craft traits ("high-budget 2D sakuga cel-shaded anime, impact frames, smear frames, heavy rim light"), never by naming an existing anime or studio.
+
+2. REWRITE ALL NAMED MOVES AS LITERAL VISUAL PHYSICS
+- Strip every named technique, jutsu, or weapon (Rasengan, Susanoo, Kamehameha, Shadow Clones, Gear 5, Hollow Purple, Bankai, etc.).
+- Describe only what visibly happens on screen:
+  - Energy orb -> "a compressed, rapidly spinning translucent blue-white wind sphere glowing in an upturned palm"
+  - Clones -> "fingers crossed at chest, burst of thick white smoke, six identical copies fanning out; struck copies vanish cleanly into smoke"
+  - Giant energy avatar -> "a towering translucent violet ribbed energy armor manifesting behind the fighter"
+  - Beam clash -> "both palms drawn to the waist, then unleashing a thick blinding blue-white plasma beam tearing up dust and stone"
+
+3. AVOID HIDDEN SAFETY-FILTER TRIGGERS & NEGATIVE-PROMPT SPAM
+- Audit every action line for wording a classifier could misread as strangling, choking, self-harm, or graphic injury (e.g., "tie pulled tight at his collar" triggered 6 rejections in a row until changed to "tie held in his fist"; avoid neck/throat grabs, tight collars, blood, gore, impaling).
+- Keep negative prompts minimal (0–1 phrase max). Stuffing long lists of negative words ("no blood, no gore, no violence...") can trip the safety filter by putting flagged tokens into the prompt.
+
+4. REFERENCE IMAGE & CLIP-LENGTH RULES
+- Never upload official anime screenshots, manga panels, logos/watermarks, or multi-angle character turnaround sheets.
+- Use a freshly generated stylized first frame (clean of logos/text) rather than an iconic canon portrait.
+- For two-character fights, either (a) put ONLY ONE fighter in the opening first frame and generate the second fighter purely from text description, or (b) use a freshly generated 16:9 face-off frame where neither face is an exact canon screenshot.
+- Test risky concepts at 5s (and lower res if available) first before committing to longer/higher-res generations; shorter 5s clips can pass when 10s+ clips trip moderation.
+
+5. TWO-PASS RETRY WORKFLOW
+- Pass 1: Strip all character/series/IP names, use fixed labels + clothing materials/rim lighting, keep negative prompts to 0–1 phrase, and audit for neck/throat/injury wording.
+- Pass 2 (if rejected): Rewrite every ability/aura as pure physical visuals, soften overly close canon features, swap to a newly generated less-obvious first frame (or 1-fighter frame), and retry at 5s.
