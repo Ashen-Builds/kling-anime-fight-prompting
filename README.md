@@ -20,6 +20,7 @@ this repo has the rules that get original, anime-style fight scenes past both fi
 | [`SKILL.md`](SKILL.md) | the agent skill: condensed rules, the two-pass retry workflow, the 45s fight structure, and both V1 and V2 rulesets |
 | [`prompts/v1-ip-scrubbing-rules.txt`](prompts/v1-ip-scrubbing-rules.txt) | V1: the baseline IP-scrubbing ruleset |
 | [`prompts/v2-hardened-moderation-safe.txt`](prompts/v2-hardened-moderation-safe.txt) | V2: the hardened ruleset that also covers hidden safety-filter triggers |
+| [`research/x-pokemon-fight-research.md`](research/x-pokemon-fight-research.md) | Dec 20, 2026 research on viral anime fight posts on X and the prompts/workflows behind them |
 
 use V2 by default. V1 is kept as the simpler baseline.
 
@@ -55,6 +56,10 @@ after that, ask the agent to write or fix an anime fight prompt and it will appl
 - lay the fight out as timed beats that keep escalating, with no resets: standoff, first exchange, power unlock, airborne and environmental destruction, finishers, then the finish.
 - add an `Audio:` line and one minimal negative line: `No on-screen text.`
 - draft at `480p` with draft mode on to check that the prompt passes moderation and the choreography works, then finalize the drafts you like at `1080p`.
+
+## dec 20, 2026 update
+
+`SKILL.md` now holds the Dec 20 skill: the V2 moderation-safe ruleset plus the mandatory viral 45s blueprint (32 numbered micro-shots across 5 acts, a physical action chain in every 1.0–1.5s shot, reference-accurate form changes, draft-first on Higgsfield). the X research behind it is in [`research/x-pokemon-fight-research.md`](research/x-pokemon-fight-research.md).
 
 ## license
 
